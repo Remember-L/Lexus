@@ -1,0 +1,4 @@
+<view class="container">
+  <button bindtap="navigateToGame">开始游戏</button>
+  <button bindtap="navigateToWrong">错词本</button>
+</view>

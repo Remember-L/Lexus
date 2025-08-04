@@ -1,0 +1,5 @@
+<view class="container">
+  <block wx:for="{{wrongList}}" wx:key="index">
+    <text>{{item.en}} - {{item.zh}}</text>
+  </block>
+</view>

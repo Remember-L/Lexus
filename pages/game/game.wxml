@@ -1,0 +1,7 @@
+<view class="container">
+  <text>翻译: {{current.zh}}</text>
+  <input bindinput="onInput" value="{{input}}" />
+  <button bindtap="submit">提交</button>
+  <text>{{feedback}}</text>
+  <text>正: {{correct}} 错: {{wrong}}</text>
+</view>

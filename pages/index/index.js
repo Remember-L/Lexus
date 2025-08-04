@@ -1,0 +1,1 @@
+Page({ navigateToGame() { wx.navigateTo({ url: '/pages/game/game' }) }, navigateToWrong() { wx.navigateTo({ url: '/pages/wrong/wrong' }) } })
